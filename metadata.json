@@ -1,0 +1,5 @@
+{
+  "name": "WikiProfile Generator",
+  "description": "Generates a Wikipedia-style profile page from raw wikitext using Gemini AI for parsing and biography generation.",
+  "requestFramePermissions": []
+}
